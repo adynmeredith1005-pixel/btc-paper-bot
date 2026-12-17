@@ -21,9 +21,11 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # newest saved state, not the commit that queued this run
       - name: Run paper bot
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -31,7 +33,9 @@ jobs:
           TEST_ALERT: ${{ github.event.inputs.test_alert }}
         run: |
           if [ "$TEST_ALERT" = "yes" ]; then python3 bot.py --test-alert; exit $?; fi
-          if [ -n "$START" ]; then python3 bot.py --start "$START"; else python3 bot.py; fi
+          # Check every minute for 40 minutes. GitHub starts scheduled runs only every
+          # ~30-45 minutes, so this keeps the gaps small.
+          if [ -n "$START" ]; then python3 bot.py --start "$START" --minutes 40; else python3 bot.py --minutes 40; fi
       - name: Save state
         run: |
           git config user.name "paper-bot"

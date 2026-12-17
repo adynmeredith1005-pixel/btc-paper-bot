@@ -546,6 +546,32 @@ def heads_up(st, cfg, bar, cross, ind, run):
                           f"few candles. EMA 9 {ind['ema']:,.0f} is closing in on VWAP {ind['vwap']:,.0f}.")
 
 
+def daily_checkin(st, cfg, bars, now, run):
+    """Once a day, after the check-in hour (Central time), send a short 'still alive' summary,
+    so a quiet day without signals never looks like a broken bot."""
+    if not bars or st.get("ind", {}).get("ema") is None:
+        return
+    hour = cfg.get("checkin_hour_ct", 8)
+    local = dt.datetime.fromtimestamp(now, CT)
+    today = local.strftime("%Y-%m-%d")
+    if local.hour < hour or st.get("checkin_day") == today:
+        return
+    st["checkin_day"] = today
+    ind = st["ind"]
+    price = bars[-1]["c"]
+    side = "ABOVE" if ind["ema"] > ind["vwap"] else "BELOW"
+    trend = ("UP (vision: buys only)" if st.get("trend") else
+             "DOWN (vision: shorts only)" if st.get("trend_dn") else "NONE (vision: no trades)")
+    lines = [f"Good morning. Bot is running. BTC {price:,.0f}.",
+             f"EMA 9 is {side} VWAP. Daily trend: {trend}."]
+    for name, b in st["books"].items():
+        p = ("flat" if not b["pos"] else
+             f"{'LONG' if b['pos'] > 0 else 'SHORT'} from {b['entry']:,.0f}")
+        lines.append(f"{name}: {p}, total {money(b['stats']['net'])} ({b['stats']['trades']} trades)")
+    run.alerts.append("\n".join(lines))
+    print("Daily check-in queued.")
+
+
 def init_state(cfg, start_ts, now):
     books = {name: new_book(bc) for name, bc in cfg["books"].items()}
     # warm up indicators on the 4 hours before the start, from the session start
@@ -577,6 +603,7 @@ def once(cfg, start=None):
     daily = [d for d in daily if d["t"] + DAY <= now]
     run = Run(alert_after=now - cfg.get("alert_window_minutes", 60) * 60)
     process(st, cfg, bars, daily, run)
+    daily_checkin(st, cfg, bars, now, run)
     if run.trades:
         new = not os.path.exists(TRADES)
         with open(TRADES, "a", newline="") as f:
@@ -595,6 +622,8 @@ def once(cfg, start=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--loop", action="store_true", help="run every 60 seconds")
+    ap.add_argument("--minutes", type=float, default=0,
+                    help="keep checking every minute for this many minutes, then stop (used on GitHub)")
     ap.add_argument("--start", help="first run only: paper trade from this UTC date")
     ap.add_argument("--test-alert", action="store_true", help="send one test alert to your phone and stop")
     a = ap.parse_args()
@@ -608,16 +637,23 @@ def main():
     cfg = load_json(CONFIG, None)
     if cfg is None:
         sys.exit("config.json missing")
+    stop_at = time.time() + a.minutes * 60 if a.minutes else None
+    repeat = a.loop or stop_at is not None
+    first = True
     while True:
         try:
-            once(cfg, a.start)
+            once(cfg, a.start if first else None)
         except Exception as e:
-            if not a.loop:
+            if not repeat:
                 raise
             print("run failed, retrying next minute:", e)
-        if not a.loop:
+        first = False
+        if not repeat:
             break
-        time.sleep(60 - time.time() % 60 + 25)   # 25 s after each minute
+        wait = 60 - time.time() % 60 + 25              # 25 s after each minute
+        if stop_at is not None and time.time() + wait > stop_at:
+            break
+        time.sleep(wait)
 
 
 if __name__ == "__main__":

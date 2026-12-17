@@ -51,5 +51,6 @@
    "fee": 0.563,
    "slippage_pts": 5
   }
- }
+ },
+ "checkin_hour_ct": 8
 }

@@ -32,7 +32,8 @@ Everything uses Coinbase nano fees ($0.563 per contract per side) and 5 points o
 Alerts: every EMA/VWAP cross, every paper entry and exit with P&L, and daily trend changes. Runs that start late send only the last 60 minutes of alerts.
 
 ## Start / stop
-- **Starts by itself** every 5 minutes once the repo has this code. GitHub often starts runs 5–15 minutes late. The bot replays every missed candle, so the paper results are the same; only the alerts are late.
+- **Starts by itself.** GitHub starts the bot every ~30–45 minutes (it doesn't honor a 5-minute schedule). Each run then **checks every minute for 40 minutes**, so new candles are seen within about a minute most of the time. The bot replays every candle it missed, so the paper results are never affected; only alert timing is.
+- **Daily check-in:** every morning after 8 AM Central you get a short "Good morning, bot is running" summary, so a quiet day never looks broken. Change the hour with `checkin_hour_ct` in `config.json`.
 - **Run now:** Actions → paper-bot → **Run workflow**. To backfill on the very first run, type a start date (e.g. `2026-12-01`).
 - **Stop:** Actions → paper-bot → **⋯ → Disable workflow**.
 - **Cost:** free on a **public** repo. On a private repo, every-5-minutes uses more than the free 2,000 minutes a month. Change `*/5` to `*/30` in `.github/workflows/paper-bot.yml` and it stays free, with the same results and later alerts.
