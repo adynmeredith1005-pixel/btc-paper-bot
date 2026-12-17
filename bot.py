@@ -491,6 +491,7 @@ def process(st, cfg, bars, daily, run):
         if not trading:
             st["last_bar"] = bar["t"]
             continue
+        heads_up(st, cfg, bar, cross, product_ind, run)
         if cross and cfg.get("alert_on_cross", True):
             run.say(bar["t"], f"5-min close {bar['c']:,.0f}: EMA 9 crossed "
                               f"{'ABOVE' if cross > 0 else 'BELOW'} VWAP "
@@ -505,6 +506,44 @@ def process(st, cfg, bars, daily, run):
             else:
                 step_cross_book(b, name, bar, cross, st.get("trend", 0), run)
         st["last_bar"] = bar["t"]
+
+
+def heads_up(st, cfg, bar, cross, ind, run):
+    """GET READY alert for the vision book: EMA is closing in on VWAP from the side that
+    would give a signal the daily trend allows, inside (or 15 min before) NY entry hours.
+    Same logic as the NinjaTrader indicator. Fires once per setup."""
+    vb = next(((n, b) for n, b in st["books"].items() if b["cfg"]["type"] == "vision"), None)
+    gap = ind["ema"] - ind["vwap"]
+    prev = ind.get("gap_prev")
+    ind["gap_prev"] = gap
+    if cross:
+        st["headsup"] = 0
+    atr = ind.get("atr")
+    if vb is None or prev is None or not atr:
+        return
+    name, b = vb
+    c = b["cfg"]
+    k = c.get("heads_up_atr", 0.3)
+    if abs(gap) > 2 * k * atr:
+        st["headsup"] = 0
+    if k <= 0 or b["pos"] or b["enter_next"] or b["exit_next"]:
+        return
+    ny = dt.datetime.fromtimestamp(bar["t"], NYZ)
+    m = ny.hour * 60 + ny.minute
+    start = c["entry_start_hhmm"] // 100 * 60 + c["entry_start_hhmm"] % 100
+    end = c["entry_end_hhmm"] // 100 * 60 + c["entry_end_hhmm"] % 100
+    if ny.weekday() >= 5 or not (start - 15 <= m <= end):
+        return
+    want = 1 if gap < 0 else -1
+    allowed = st.get("trend", 0) if want > 0 else (st.get("trend_dn", 0) and c.get("allow_shorts", True))
+    same_day = b.get("day") == ny.strftime("%Y-%m-%d")
+    limits_ok = not same_day or (b.get("day_trades", 0) < c["max_trades_per_day"]
+                                 and b.get("day_r", 0.0) > -c["daily_loss_r"])
+    if allowed and limits_ok and abs(gap) <= k * atr and abs(gap) < abs(prev) and st.get("headsup", 0) != want:
+        st["headsup"] = want
+        what = "BUY" if want > 0 else "SHORT"
+        run.say(bar["t"], f"GET READY (paper, {name} rules): BTC may give a {what} signal in the next "
+                          f"few candles. EMA 9 {ind['ema']:,.0f} is closing in on VWAP {ind['vwap']:,.0f}.")
 
 
 def init_state(cfg, start_ts, now):

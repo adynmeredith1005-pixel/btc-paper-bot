@@ -41,7 +41,8 @@
    "daily_loss_r": 2.0,
    "allow_shorts": true,
    "fee": 0.563,
-   "slippage_pts": 5
+   "slippage_pts": 5,
+   "heads_up_atr": 0.3
   },
   "daily_trend": {
    "type": "trend",
