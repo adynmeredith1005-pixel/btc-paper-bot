@@ -1,4 +1,10 @@
-# BTC paper bot (24/7)
+# BTC paper bot (24/7) + NinjaTrader alert bot
+
+**Live scoreboard → [STATUS.md](STATUS.md)** (updates every 5 minutes) · **Every paper trade → [trades.csv](trades.csv)**
+
+**NinjaTrader alert bot** (GET READY / BUY NOW / SHORT NOW / EXIT NOW for MES, MNQ, MYM, M2K, MGC, MCL) → **[ninjatrader/](ninjatrader/)**. Start with [ninjatrader/README.md](ninjatrader/README.md).
+
+---
 
 **Paper trading only.** It never logs in anywhere and never places orders. It reads public Bitcoin prices from Coinbase (no account or key needed) every 5 minutes and keeps four paper accounts ("books"):
 
