@@ -1,0 +1,127 @@
+book,side,entry_time_ct,exit_time_ct,entry,exit_avg,contracts,gross_pts,fees,pnl,reason
+your_rule,SHORT,Nov 30 07:10 PM CT,Nov 30 07:15 PM CT,59344.8,59463.23,6,-118.4,6.76,-13.86,opposite cross
+trend_filtered,SHORT,Nov 30 07:10 PM CT,Nov 30 07:15 PM CT,59344.8,59463.23,6,-118.4,6.76,-13.86,opposite cross
+your_rule,LONG,Nov 30 07:15 PM CT,Nov 30 07:20 PM CT,59463.23,59315.7,6,-147.5,6.76,-15.61,opposite cross
+your_rule,SHORT,Nov 30 07:20 PM CT,Nov 30 08:10 PM CT,59315.7,59527.21,6,-211.5,6.76,-19.45,opposite cross
+trend_filtered,SHORT,Nov 30 07:20 PM CT,Nov 30 08:10 PM CT,59315.7,59527.21,6,-211.5,6.76,-19.45,opposite cross
+your_rule,LONG,Nov 30 08:10 PM CT,Nov 30 08:25 PM CT,59527.21,60118.79,6,591.6,6.76,28.74,"half at target, rest opposite cross"
+your_rule,SHORT,Nov 30 08:25 PM CT,Nov 30 08:30 PM CT,60110.36,60324.56,6,-214.2,6.76,-19.61,opposite cross
+trend_filtered,SHORT,Nov 30 08:25 PM CT,Nov 30 08:30 PM CT,60110.36,60324.56,6,-214.2,6.76,-19.61,opposite cross
+your_rule,LONG,Nov 30 08:30 PM CT,Nov 30 08:55 PM CT,60324.56,60019.56,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 01 12:05 PM CT,Dec 01 12:15 PM CT,60352.02,60473.91,128,-121.9,144.13,-300.15,"stop, -1.0R before fees"
+trend_filtered,SHORT,Dec 01 12:05 PM CT,Dec 01 12:35 PM CT,60352.02,60657.02,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 01 06:55 PM CT,Dec 01 08:00 PM CT,59737.87,59640.24,6,-97.6,6.76,-12.61,opposite cross
+your_rule,SHORT,Dec 01 08:00 PM CT,Dec 01 08:05 PM CT,59640.24,59729.78,6,-89.5,6.76,-12.13,opposite cross
+trend_filtered,SHORT,Dec 01 08:00 PM CT,Dec 01 08:05 PM CT,59640.24,59729.78,6,-89.5,6.76,-12.13,opposite cross
+your_rule,LONG,Dec 01 08:05 PM CT,Dec 01 08:10 PM CT,59729.78,59590.37,6,-139.4,6.76,-15.12,opposite cross
+your_rule,SHORT,Dec 01 08:10 PM CT,Dec 01 08:40 PM CT,59590.37,59783.05,6,-192.7,6.76,-18.32,opposite cross
+trend_filtered,SHORT,Dec 01 08:10 PM CT,Dec 01 08:40 PM CT,59590.37,59783.05,6,-192.7,6.76,-18.32,opposite cross
+your_rule,LONG,Dec 01 08:40 PM CT,Dec 01 09:35 PM CT,59783.05,59549.66,6,-233.4,6.76,-20.76,opposite cross
+trend_filtered,SHORT,Dec 01 09:35 PM CT,Dec 01 09:55 PM CT,59549.66,59811.1,6,-261.4,6.76,-22.44,opposite cross
+trend_filtered,SHORT,Dec 02 01:15 AM CT,Dec 02 01:45 AM CT,59701.11,59943.44,6,-242.3,6.76,-21.3,opposite cross
+your_rule,SHORT,Dec 02 06:10 PM CT,Dec 02 06:20 PM CT,58979.28,59053.42,6,-74.1,6.76,-11.2,opposite cross
+trend_filtered,SHORT,Dec 02 06:10 PM CT,Dec 02 06:20 PM CT,58979.28,59053.42,6,-74.1,6.76,-11.2,opposite cross
+your_rule,LONG,Dec 02 06:20 PM CT,Dec 02 10:20 PM CT,59053.42,59080.31,6,26.9,6.76,-5.14,opposite cross
+your_rule,SHORT,Dec 02 10:20 PM CT,Dec 03 10:00 AM CT,59080.31,56546.42,6,2533.9,6.76,145.28,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 02 10:20 PM CT,Dec 03 10:00 AM CT,59080.31,56546.42,6,2533.9,6.76,145.28,"half at target, rest opposite cross"
+your_rule,LONG,Dec 03 10:00 AM CT,Dec 03 10:10 AM CT,54612.54,54307.54,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 03 11:15 AM CT,Dec 03 11:15 AM CT,53713.16,54018.16,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 03 11:15 AM CT,Dec 03 11:15 AM CT,53713.16,54018.16,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 03 11:15 AM CT,Dec 03 03:00 PM CT,53713.16,52453.71,45,1259.5,50.67,516.08,"end of NY day, +3.8R before fees"
+your_rule,LONG,Dec 03 04:30 PM CT,Dec 03 04:35 PM CT,54203.36,53898.36,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 03 05:10 PM CT,Dec 04 06:30 AM CT,53496.61,52566.59,6,930.0,6.76,49.05,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 03 05:10 PM CT,Dec 04 06:30 AM CT,53496.61,52566.59,6,930.0,6.76,49.05,"half at target, rest opposite cross"
+your_rule,LONG,Dec 04 06:30 AM CT,Dec 04 06:35 AM CT,52236.57,51931.57,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 04 08:50 AM CT,Dec 04 08:50 AM CT,51015.31,51320.31,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 04 08:50 AM CT,Dec 04 08:50 AM CT,51015.31,51320.31,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 04 08:50 AM CT,Dec 04 08:50 AM CT,51015.31,51377.13,42,-361.8,47.29,-199.25,"stop, -1.0R before fees"
+your_rule,LONG,Dec 04 06:10 PM CT,Dec 04 06:10 PM CT,44802.24,44497.24,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 04 06:40 PM CT,Dec 04 10:15 PM CT,44780.25,44424.18,6,356.1,6.76,14.61,"half at target, rest opposite cross"
+your_rule,LONG,Dec 04 10:15 PM CT,Dec 04 10:15 PM CT,44668.12,44363.12,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 04 06:40 PM CT,Dec 04 10:15 PM CT,44780.25,44424.18,6,356.1,6.76,14.61,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 05 04:30 AM CT,Dec 05 04:35 AM CT,43599.97,43452.47,6,147.5,6.76,2.09,"half at target, rest stop"
+trend_filtered,SHORT,Dec 05 04:30 AM CT,Dec 05 04:35 AM CT,43599.97,43452.47,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,LONG,Dec 05 11:35 AM CT,Dec 05 12:15 PM CT,44172.01,44319.51,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,SHORT,Dec 05 01:10 PM CT,Dec 05 03:20 PM CT,43326.39,43178.89,6,147.5,6.76,2.09,"half at target, rest stop"
+trend_filtered,SHORT,Dec 05 01:10 PM CT,Dec 05 03:20 PM CT,43326.39,43178.89,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,LONG,Dec 05 03:50 PM CT,Dec 05 04:30 PM CT,43756.11,43451.11,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 05 04:40 PM CT,Dec 05 07:20 PM CT,43387.55,43134.64,6,252.9,6.76,8.42,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 05 04:40 PM CT,Dec 05 07:20 PM CT,43387.55,43134.64,6,252.9,6.76,8.42,"half at target, rest opposite cross"
+your_rule,LONG,Dec 05 07:20 PM CT,Dec 06 01:00 AM CT,43481.73,43826.11,6,344.4,6.76,13.91,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 06 01:00 AM CT,Dec 06 01:35 AM CT,43570.48,43875.48,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 06 01:00 AM CT,Dec 06 01:35 AM CT,43570.48,43875.48,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 06 01:50 AM CT,Dec 06 03:00 AM CT,44030.74,43725.74,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 06 08:05 PM CT,Dec 07 06:15 AM CT,46867.81,47406.38,6,538.6,6.76,25.56,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 07 06:15 AM CT,Dec 07 09:35 AM CT,47344.95,47197.45,6,147.5,6.76,2.09,"half at target, rest stop"
+trend_filtered,SHORT,Dec 07 06:15 AM CT,Dec 07 09:35 AM CT,47344.95,47197.45,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,LONG,Dec 07 09:45 AM CT,Dec 07 10:40 AM CT,47614.53,47309.53,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 07 06:35 PM CT,Dec 07 08:30 PM CT,47081.86,47386.86,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 07 06:35 PM CT,Dec 07 08:30 PM CT,47081.86,47386.86,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 07 08:35 PM CT,Dec 07 08:40 PM CT,47424.05,47119.05,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 07 08:55 PM CT,Dec 07 10:25 PM CT,46852.61,47068.65,6,-216.0,6.76,-19.72,opposite cross
+trend_filtered,SHORT,Dec 07 08:55 PM CT,Dec 07 10:25 PM CT,46852.61,47068.65,6,-216.0,6.76,-19.72,opposite cross
+trend_filtered,SHORT,Dec 08 08:45 AM CT,Dec 08 12:05 PM CT,47048.7,46901.2,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,SHORT,Dec 08 07:00 PM CT,Dec 08 07:05 PM CT,47325.91,47412.52,6,-86.6,6.76,-11.95,opposite cross
+trend_filtered,SHORT,Dec 08 07:00 PM CT,Dec 08 07:05 PM CT,47325.91,47412.52,6,-86.6,6.76,-11.95,opposite cross
+your_rule,LONG,Dec 08 07:05 PM CT,Dec 08 07:10 PM CT,47412.52,47334.08,6,-78.4,6.76,-11.46,opposite cross
+your_rule,SHORT,Dec 08 07:10 PM CT,Dec 08 07:15 PM CT,47334.08,47436.25,6,-102.2,6.76,-12.89,opposite cross
+trend_filtered,SHORT,Dec 08 07:10 PM CT,Dec 08 07:15 PM CT,47334.08,47436.25,6,-102.2,6.76,-12.89,opposite cross
+your_rule,LONG,Dec 08 07:15 PM CT,Dec 08 08:30 PM CT,47436.25,47254.12,6,-182.1,6.76,-17.68,opposite cross
+your_rule,SHORT,Dec 08 08:30 PM CT,Dec 08 10:40 PM CT,47254.12,47420.83,6,-166.7,6.76,-16.76,opposite cross
+trend_filtered,SHORT,Dec 08 08:30 PM CT,Dec 08 10:40 PM CT,47254.12,47420.83,6,-166.7,6.76,-16.76,opposite cross
+your_rule,SHORT,Dec 09 06:40 PM CT,Dec 10 08:30 PM CT,50019.32,48286.17,6,1733.2,6.76,97.23,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 09 06:40 PM CT,Dec 10 08:30 PM CT,50019.32,48286.17,6,1733.2,6.76,97.23,"half at target, rest opposite cross"
+your_rule,LONG,Dec 10 08:30 PM CT,Dec 10 08:35 PM CT,47153.02,46884.07,6,-268.9,6.76,-22.89,opposite cross
+your_rule,SHORT,Dec 10 08:35 PM CT,Dec 10 10:35 PM CT,46884.07,46940.34,6,-56.3,6.76,-10.13,opposite cross
+trend_filtered,SHORT,Dec 10 08:35 PM CT,Dec 10 10:35 PM CT,46884.07,46940.34,6,-56.3,6.76,-10.13,opposite cross
+your_rule,LONG,Dec 10 10:35 PM CT,Dec 10 10:50 PM CT,46940.34,46669.32,6,-271.0,6.76,-23.02,opposite cross
+your_rule,SHORT,Dec 10 10:50 PM CT,Dec 11 04:00 AM CT,46669.32,46974.32,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 10 10:50 PM CT,Dec 11 04:00 AM CT,46669.32,46974.32,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 11 04:10 AM CT,Dec 11 04:45 AM CT,46912.29,46699.29,6,-213.0,6.76,-19.54,opposite cross
+your_rule,SHORT,Dec 11 04:45 AM CT,Dec 11 04:50 AM CT,46699.29,46816.3,6,-117.0,6.76,-13.78,opposite cross
+trend_filtered,SHORT,Dec 11 04:45 AM CT,Dec 11 04:50 AM CT,46699.29,46816.3,6,-117.0,6.76,-13.78,opposite cross
+your_rule,LONG,Dec 11 04:50 AM CT,Dec 11 07:05 AM CT,46816.3,46604.39,6,-211.9,6.76,-19.47,opposite cross
+your_rule,SHORT,Dec 11 07:05 AM CT,Dec 11 09:50 AM CT,46604.39,46456.89,6,147.5,6.76,2.09,"half at target, rest stop"
+trend_filtered,SHORT,Dec 11 07:05 AM CT,Dec 11 09:50 AM CT,46604.39,46456.89,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,LONG,Dec 11 10:25 AM CT,Dec 11 10:45 AM CT,46818.26,46513.26,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 11 10:50 AM CT,Dec 11 10:55 AM CT,46464.79,46690.68,67,-225.9,75.44,-226.79,"stop, -1.0R before fees"
+your_rule,SHORT,Dec 11 10:50 AM CT,Dec 11 11:00 AM CT,46464.79,46713.57,6,-248.8,6.76,-21.68,opposite cross
+trend_filtered,SHORT,Dec 11 10:50 AM CT,Dec 11 11:00 AM CT,46464.79,46713.57,6,-248.8,6.76,-21.68,opposite cross
+vision,SHORT,Dec 11 02:15 PM CT,Dec 11 02:35 PM CT,46475.33,46582.04,147,-106.7,165.52,-322.38,"stop, -1.0R before fees"
+trend_filtered,SHORT,Dec 11 02:15 PM CT,Dec 11 03:10 PM CT,46475.33,46780.33,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 11 06:35 PM CT,Dec 12 05:35 PM CT,47224.76,47684.17,6,459.4,6.76,20.81,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 12 05:35 PM CT,Dec 12 06:40 PM CT,47543.59,47737.12,6,-193.5,6.76,-18.37,opposite cross
+trend_filtered,SHORT,Dec 12 05:35 PM CT,Dec 12 06:40 PM CT,47543.59,47737.12,6,-193.5,6.76,-18.37,opposite cross
+your_rule,LONG,Dec 12 06:40 PM CT,Dec 13 04:05 AM CT,47737.12,48178.33,6,441.2,6.76,19.72,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 13 04:05 AM CT,Dec 13 12:50 PM CT,48019.54,47725.28,6,294.3,6.76,10.9,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 13 04:05 AM CT,Dec 13 12:50 PM CT,48019.54,47725.28,6,294.3,6.76,10.9,"half at target, rest opposite cross"
+your_rule,LONG,Dec 13 12:50 PM CT,Dec 13 01:00 PM CT,48031.03,47947.34,6,-83.7,6.76,-11.78,opposite cross
+your_rule,SHORT,Dec 13 01:00 PM CT,Dec 13 08:35 PM CT,47947.34,47555.11,6,392.2,6.76,16.78,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 13 01:00 PM CT,Dec 13 08:35 PM CT,47947.34,47555.11,6,392.2,6.76,16.78,"half at target, rest opposite cross"
+your_rule,LONG,Dec 13 08:35 PM CT,Dec 13 09:15 PM CT,47762.87,47457.87,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 13 09:25 PM CT,Dec 14 12:40 AM CT,47417.55,47510.26,6,-92.7,6.76,-12.32,opposite cross
+trend_filtered,SHORT,Dec 13 09:25 PM CT,Dec 14 12:40 AM CT,47417.55,47510.26,6,-92.7,6.76,-12.32,opposite cross
+your_rule,LONG,Dec 14 12:40 AM CT,Dec 14 01:25 AM CT,47510.26,47280.1,6,-230.2,6.76,-20.57,opposite cross
+your_rule,SHORT,Dec 14 01:25 AM CT,Dec 15 04:00 AM CT,47280.1,45786.41,6,1493.7,6.76,82.87,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 14 01:25 AM CT,Dec 15 04:00 AM CT,47280.1,45786.41,6,1493.7,6.76,82.87,"half at target, rest opposite cross"
+your_rule,LONG,Dec 15 04:00 AM CT,Dec 15 09:15 AM CT,44892.72,45040.22,6,147.5,6.76,2.09,"half at target, rest stop"
+your_rule,SHORT,Dec 15 09:20 AM CT,Dec 15 09:20 AM CT,44742.63,45047.63,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 15 09:20 AM CT,Dec 15 09:20 AM CT,44742.63,45047.63,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 15 09:20 AM CT,Dec 15 09:20 AM CT,44742.63,45001.28,59,-258.6,66.43,-219.04,"stop, -1.0R before fees"
+your_rule,LONG,Dec 15 09:25 AM CT,Dec 15 09:30 AM CT,45031.55,44824.82,6,-206.7,6.76,-19.16,opposite cross
+your_rule,SHORT,Dec 15 09:30 AM CT,Dec 15 09:45 AM CT,44824.82,45129.82,6,-305.0,6.76,-25.06,stop
+trend_filtered,SHORT,Dec 15 09:30 AM CT,Dec 15 09:45 AM CT,44824.82,45129.82,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 15 09:30 AM CT,Dec 15 09:45 AM CT,44824.82,44971.96,60,-147.1,67.56,-155.84,"closed back across VWAP, -0.6R before fees"
+your_rule,LONG,Dec 15 09:55 AM CT,Dec 15 10:00 AM CT,45069.18,44764.18,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 15 10:15 AM CT,Dec 15 10:15 AM CT,44877.01,45093.28,70,-216.3,78.82,-230.21,"stop, -1.0R before fees"
+your_rule,SHORT,Dec 15 10:15 AM CT,Dec 15 10:20 AM CT,44877.01,45088.29,6,-211.3,6.76,-19.43,opposite cross
+trend_filtered,SHORT,Dec 15 10:15 AM CT,Dec 15 10:20 AM CT,44877.01,45088.29,6,-211.3,6.76,-19.43,opposite cross
+your_rule,LONG,Dec 15 10:20 AM CT,Dec 15 10:30 AM CT,45088.29,44783.29,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 15 10:35 AM CT,Dec 15 10:55 AM CT,44801.55,45043.79,6,-242.2,6.76,-21.29,opposite cross
+trend_filtered,SHORT,Dec 15 10:35 AM CT,Dec 15 10:55 AM CT,44801.55,45043.79,6,-242.2,6.76,-21.29,opposite cross
+trend_filtered,SHORT,Dec 15 11:05 AM CT,Dec 15 11:50 AM CT,44872.93,45119.22,6,-246.3,6.76,-21.53,opposite cross
+your_rule,SHORT,Dec 16 12:35 AM CT,Dec 16 02:35 PM CT,44257.2,43776.69,6,480.5,6.76,22.07,"half at target, rest opposite cross"
+trend_filtered,SHORT,Dec 15 04:50 PM CT,Dec 16 02:35 PM CT,44945.55,44120.87,6,824.7,6.76,42.72,"half at target, rest opposite cross"
+your_rule,LONG,Dec 16 02:35 PM CT,Dec 16 06:35 PM CT,43896.19,44476.28,6,580.1,6.76,28.05,"half at target, rest opposite cross"
+your_rule,SHORT,Dec 16 06:35 PM CT,Dec 16 06:45 PM CT,44456.36,44396.01,6,60.3,6.76,-3.14,opposite cross
+trend_filtered,SHORT,Dec 16 06:35 PM CT,Dec 16 06:45 PM CT,44456.36,44396.01,6,60.3,6.76,-3.14,opposite cross
