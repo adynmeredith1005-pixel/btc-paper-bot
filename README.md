@@ -27,6 +27,8 @@ Everything uses Coinbase nano fees ($0.563 per contract per side) and 5 points o
 2. Tap **+**. Subscribe to a topic name nobody would guess, e.g. `vision-btc-8h3k29x`. Anyone who knows the name can read the alerts.
 3. In this repo, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `NTFY_TOPIC` and paste the topic name as the value.
 
+**Test it:** Actions → paper-bot → **Run workflow** → type `yes` under "Only send a test alert" → **Run workflow**. Your phone should buzz within a minute.
+
 Alerts: every EMA/VWAP cross, every paper entry and exit with P&L, and daily trend changes. Runs that start late send only the last 60 minutes of alerts.
 
 ## Start / stop

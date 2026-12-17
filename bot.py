@@ -596,7 +596,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--loop", action="store_true", help="run every 60 seconds")
     ap.add_argument("--start", help="first run only: paper trade from this UTC date")
+    ap.add_argument("--test-alert", action="store_true", help="send one test alert to your phone and stop")
     a = ap.parse_args()
+    if a.test_alert:
+        if not os.environ.get("NTFY_TOPIC", "").strip():
+            sys.exit("NTFY_TOPIC is not set: add it under Settings > Secrets and variables > Actions.")
+        notify(["TEST: your BTC paper bot can reach your phone. Real alerts come on EMA/VWAP crosses, "
+                "paper trades, GET READY setups and daily trend changes."])
+        print("Test alert sent.")
+        return
     cfg = load_json(CONFIG, None)
     if cfg is None:
         sys.exit("config.json missing")

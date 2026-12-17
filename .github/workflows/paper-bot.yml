@@ -10,6 +10,9 @@ on:
       start:
         description: "First run only: paper trade from this date (YYYY-MM-DD, UTC). Leave empty to start now."
         required: false
+      test_alert:
+        description: "Only send a test alert to your phone (type yes)"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -25,7 +28,9 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           START: ${{ github.event.inputs.start }}
+          TEST_ALERT: ${{ github.event.inputs.test_alert }}
         run: |
+          if [ "$TEST_ALERT" = "yes" ]; then python3 bot.py --test-alert; exit $?; fi
           if [ -n "$START" ]; then python3 bot.py --start "$START"; else python3 bot.py; fi
       - name: Save state
         run: |
