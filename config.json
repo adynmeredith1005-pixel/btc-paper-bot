@@ -1,0 +1,54 @@
+{
+ "product": "BTC-USD",
+ "ema_length": 9,
+ "vwap_source": "ohlc4",
+ "alert_on_cross": true,
+ "alert_window_minutes": 60,
+ "books": {
+  "your_rule": {
+   "type": "cross",
+   "describe": "Your CLAUDE.md rule. EMA 9 / VWAP cross on 5-min, both directions. 6 contracts, stop 300 pts, half off at +600, rest at the opposite cross, stop for the day at -$60.",
+   "contracts": 6,
+   "stop_pts": 300,
+   "target_pts": 600,
+   "target_fraction": 0.5,
+   "daily_loss_limit": 60,
+   "fee": 0.563,
+   "slippage_pts": 5
+  },
+  "trend_filtered": {
+   "type": "cross",
+   "filter": "daily_trend",
+   "describe": "Same as your_rule, but longs only when the daily trend rule is LONG and shorts only when it is CASH. Untested idea: this is what the paper run is for.",
+   "contracts": 6,
+   "stop_pts": 300,
+   "target_pts": 600,
+   "target_fraction": 0.5,
+   "daily_loss_limit": 60,
+   "fee": 0.563,
+   "slippage_pts": 5
+  },
+  "vision": {
+   "type": "vision",
+   "describe": "Same rules as the NinjaTrader indicator VisionVwapEma: EMA 9 / VWAP cross only in the daily-trend direction (Donchian 20/10, long and short), entries 9:45 AM-3:30 PM New York, stop 1 x ATR(14), no target, exit when a candle closes back across VWAP, flat by 3:55 PM NY, max 3 trades and -2R a day. Risk $150 a trade. On Coinbase fees this rule is expected to lose (it needs fees under about 0.02% a side): watch the 'Gross before fees' column.",
+   "risk_usd": 150,
+   "max_contracts": 500,
+   "stop_atr": 1.0,
+   "entry_start_hhmm": 945,
+   "entry_end_hhmm": 1530,
+   "flat_hhmm": 1555,
+   "max_trades_per_day": 3,
+   "daily_loss_r": 2.0,
+   "allow_shorts": true,
+   "fee": 0.563,
+   "slippage_pts": 5
+  },
+  "daily_trend": {
+   "type": "trend",
+   "describe": "Donchian 20/10 on the daily chart: long when BTC closes above the 20-day high, cash when it closes below the 10-day low. Sized at $15,000, no leverage. The one rule that held up in the 2018-2026 test.",
+   "notional_usd": 15000,
+   "fee": 0.563,
+   "slippage_pts": 5
+  }
+ }
+}
