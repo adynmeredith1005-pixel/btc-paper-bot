@@ -137,3 +137,4 @@ trend_filtered,SHORT,Dec 17 08:10 PM CT,Dec 18 08:45 AM CT,44897.51,44750.01,6,1
 your_rule,LONG,Dec 18 09:10 AM CT,Dec 18 06:10 PM CT,44867.83,45626.53,6,758.7,6.76,38.77,"half at target, rest opposite cross"
 your_rule,SHORT,Dec 18 06:10 PM CT,Dec 18 06:30 PM CT,45785.23,46090.23,6,-305.0,6.76,-25.06,stop
 trend_filtered,SHORT,Dec 18 06:10 PM CT,Dec 18 06:30 PM CT,45785.23,46090.23,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 18 06:55 PM CT,Dec 19 08:10 PM CT,46142.86,46757.86,6,615.0,6.76,30.14,"half at target, rest opposite cross"
