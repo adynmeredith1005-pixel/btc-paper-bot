@@ -1,16 +1,16 @@
 # BTC paper bot: status
 
-Updated Dec 22 12:00 PM CT. Last closed 5-min candle Dec 22 11:55 AM CT, BTC 45,002. **Paper only: no real orders.**
+Updated Dec 22 12:40 PM CT. Last closed 5-min candle Dec 22 12:35 PM CT, BTC 45,197. **Paper only: no real orders.**
 
-**5-min:** EMA 9 45,058 is below VWAP 45,260.
+**5-min:** EMA 9 45,106 is below VWAP 45,255.
 
 **Daily trend rule (Donchian 20/10):** CASH. Trend rules long: 0 of 8 (none).
 
 | Book | Position | Trades | Win rate | Net after fees | Fees paid | Gross before fees | Max drawdown | Longest losing streak |
 |---|---|---|---|---|---|---|---|---|
 | your_rule | flat | 96 | 31% | -$567.22 | $648.58 | +$81.36 | -$567.22 | 9 |
-| trend_filtered | SHORT 6 @ 45,141 (+$8.38 open) | 55 | 35% | -$163.34 | $371.58 | +$208.24 | -$171.41 | 9 |
-| vision | SHORT 135 @ 45,141 (+$188.55 open) | 8 | 12% | -$1,137.58 | $695.87 | -$441.71 | -$1,353.51 | 6 |
+| trend_filtered | SHORT 6 @ 45,141 (-$3.35 open) | 55 | 35% | -$163.34 | $371.58 | +$208.24 | -$171.41 | 9 |
+| vision | SHORT 135 @ 45,141 (-$75.29 open) | 8 | 12% | -$1,137.58 | $695.87 | -$441.71 | -$1,353.51 | 6 |
 | daily_trend | flat | 0 | - | +$0.00 | $0.00 | +$0.00 | +$0.00 | 0 |
 
 Paper trading since Nov 30 06:00 PM CT.
