@@ -1,15 +1,15 @@
 # BTC paper bot: status
 
-Updated Dec 21 06:40 PM CT. Last closed 5-min candle Dec 21 06:35 PM CT, BTC 44,948. **Paper only: no real orders.**
+Updated Dec 21 07:20 PM CT. Last closed 5-min candle Dec 21 07:15 PM CT, BTC 44,895. **Paper only: no real orders.**
 
-**5-min:** EMA 9 44,976 is above VWAP 44,963.
+**5-min:** EMA 9 44,907 is below VWAP 44,937.
 
 **Daily trend rule (Donchian 20/10):** CASH. Trend rules long: 0 of 8 (none).
 
 | Book | Position | Trades | Win rate | Net after fees | Fees paid | Gross before fees | Max drawdown | Longest losing streak |
 |---|---|---|---|---|---|---|---|---|
-| your_rule | LONG 6 @ 44,921 (+$1.67 open) | 90 | 32% | -$454.99 | $608.04 | +$153.05 | -$487.45 | 9 |
-| trend_filtered | flat | 52 | 37% | -$88.17 | $351.31 | +$263.14 | -$163.36 | 9 |
+| your_rule | SHORT 6 @ 44,798 (-$5.82 open) | 91 | 32% | -$469.09 | $614.80 | +$145.71 | -$487.45 | 9 |
+| trend_filtered | SHORT 6 @ 44,798 (-$5.82 open) | 52 | 37% | -$88.17 | $351.31 | +$263.14 | -$163.36 | 9 |
 | vision | flat | 8 | 12% | -$1,137.58 | $695.87 | -$441.71 | -$1,353.51 | 6 |
 | daily_trend | flat | 0 | - | +$0.00 | $0.00 | +$0.00 | +$0.00 | 0 |
 
@@ -25,6 +25,7 @@ Paper trading since Nov 30 06:00 PM CT.
 
 | Book | Side | In | Out | Entry | Exit | Qty | P&L | Why |
 |---|---|---|---|---|---|---|---|---|
+| your_rule | LONG | Dec 21 06:15 PM CT | Dec 21 07:05 PM CT | 44,921 | 44,798 | 6 | -$14.10 | opposite cross |
 | trend_filtered | SHORT | Dec 21 02:25 AM CT | Dec 21 06:15 PM CT | 45,504 | 44,912 | 6 | +$28.75 | half at target, rest opposite cross |
 | your_rule | SHORT | Dec 21 02:25 AM CT | Dec 21 06:15 PM CT | 45,504 | 44,912 | 6 | +$28.75 | half at target, rest opposite cross |
 | your_rule | LONG | Dec 21 12:40 AM CT | Dec 21 02:15 AM CT | 45,911 | 45,606 | 6 | -$25.06 | stop |
@@ -39,7 +40,6 @@ Paper trading since Nov 30 06:00 PM CT.
 | your_rule | LONG | Dec 18 06:55 PM CT | Dec 19 08:10 PM CT | 46,143 | 46,758 | 6 | +$30.14 | half at target, rest opposite cross |
 | trend_filtered | SHORT | Dec 18 06:10 PM CT | Dec 18 06:30 PM CT | 45,785 | 46,090 | 6 | -$25.06 | stop |
 | your_rule | SHORT | Dec 18 06:10 PM CT | Dec 18 06:30 PM CT | 45,785 | 46,090 | 6 | -$25.06 | stop |
-| your_rule | LONG | Dec 18 09:10 AM CT | Dec 18 06:10 PM CT | 44,868 | 45,627 | 6 | +$38.77 | half at target, rest opposite cross |
 
 ## Read this before trusting any number here
 - A few weeks of paper results is a small sample. In the 1-year backtest, one good week (Dec 12-16) looked great and the year lost.
