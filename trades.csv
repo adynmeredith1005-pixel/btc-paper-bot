@@ -168,3 +168,4 @@ trend_filtered,SHORT,Dec 23 02:45 AM CT,Dec 23 03:10 AM CT,47185.91,47338.62,6,-
 your_rule,LONG,Dec 23 03:10 AM CT,Dec 23 03:30 AM CT,47338.62,47114.0,6,-224.6,6.76,-20.23,opposite cross
 your_rule,SHORT,Dec 23 03:30 AM CT,Dec 23 06:25 AM CT,47114.0,47334.44,6,-220.4,6.76,-19.98,opposite cross
 trend_filtered,SHORT,Dec 23 03:30 AM CT,Dec 23 06:25 AM CT,47114.0,47334.44,6,-220.4,6.76,-19.98,opposite cross
+trend_filtered,SHORT,Dec 23 07:20 AM CT,Dec 23 01:40 PM CT,47188.03,46833.72,6,354.3,6.76,14.5,"half at target, rest opposite cross"
