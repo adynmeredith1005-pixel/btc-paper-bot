@@ -177,3 +177,4 @@ trend_filtered,SHORT,Dec 23 06:55 PM CT,Dec 23 07:15 PM CT,46908.45,47125.02,6,-
 your_rule,LONG,Dec 23 07:15 PM CT,Dec 23 09:35 PM CT,47125.02,46948.66,6,-176.4,6.76,-17.34,opposite cross
 your_rule,SHORT,Dec 23 09:35 PM CT,Dec 23 10:15 PM CT,46948.66,47165.41,6,-216.8,6.76,-19.76,opposite cross
 trend_filtered,SHORT,Dec 23 09:35 PM CT,Dec 23 10:15 PM CT,46948.66,47165.41,6,-216.8,6.76,-19.76,opposite cross
+vision,SHORT,Dec 24 01:10 PM CT,Dec 24 02:55 PM CT,48378.49,48602.65,68,-224.2,76.57,-229.0,"stop, -1.0R before fees"
