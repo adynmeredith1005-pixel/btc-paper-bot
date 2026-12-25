@@ -179,3 +179,5 @@ your_rule,SHORT,Dec 23 09:35 PM CT,Dec 23 10:15 PM CT,46948.66,47165.41,6,-216.8
 trend_filtered,SHORT,Dec 23 09:35 PM CT,Dec 23 10:15 PM CT,46948.66,47165.41,6,-216.8,6.76,-19.76,opposite cross
 vision,SHORT,Dec 24 01:10 PM CT,Dec 24 02:55 PM CT,48378.49,48602.65,68,-224.2,76.57,-229.0,"stop, -1.0R before fees"
 trend_filtered,SHORT,Dec 24 01:10 PM CT,Dec 24 04:05 PM CT,48378.49,48683.49,6,-305.0,6.76,-25.06,stop
+your_rule,SHORT,Dec 24 09:15 PM CT,Dec 24 11:05 PM CT,49221.35,49457.85,6,-236.5,6.76,-20.95,opposite cross
+trend_filtered,SHORT,Dec 24 09:15 PM CT,Dec 24 11:05 PM CT,49221.35,49457.85,6,-236.5,6.76,-20.95,opposite cross
