@@ -181,3 +181,4 @@ vision,SHORT,Dec 24 01:10 PM CT,Dec 24 02:55 PM CT,48378.49,48602.65,68,-224.2,7
 trend_filtered,SHORT,Dec 24 01:10 PM CT,Dec 24 04:05 PM CT,48378.49,48683.49,6,-305.0,6.76,-25.06,stop
 your_rule,SHORT,Dec 24 09:15 PM CT,Dec 24 11:05 PM CT,49221.35,49457.85,6,-236.5,6.76,-20.95,opposite cross
 trend_filtered,SHORT,Dec 24 09:15 PM CT,Dec 24 11:05 PM CT,49221.35,49457.85,6,-236.5,6.76,-20.95,opposite cross
+your_rule,LONG,Dec 24 11:05 PM CT,Dec 25 07:30 AM CT,49457.85,49800.46,6,342.6,6.76,13.8,"half at target, rest opposite cross"
