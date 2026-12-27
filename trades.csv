@@ -193,3 +193,4 @@ trend_filtered,SHORT,Dec 25 08:55 PM CT,Dec 26 07:15 AM CT,49472.46,49118.37,6,3
 your_rule,LONG,Dec 26 07:15 AM CT,Dec 26 03:35 PM CT,49364.28,49124.98,6,-239.3,6.76,-21.11,opposite cross
 your_rule,SHORT,Dec 26 03:35 PM CT,Dec 26 06:20 PM CT,49124.98,49429.98,6,-305.0,6.76,-25.06,stop
 trend_filtered,SHORT,Dec 26 03:35 PM CT,Dec 26 06:20 PM CT,49124.98,49429.98,6,-305.0,6.76,-25.06,stop
+your_rule,LONG,Dec 26 06:30 PM CT,Dec 26 06:50 PM CT,49393.46,49294.43,6,-99.0,6.76,-12.7,opposite cross
