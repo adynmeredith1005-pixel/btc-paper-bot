@@ -209,3 +209,6 @@ your_rule,LONG,Dec 28 07:35 AM CT,Dec 28 08:40 AM CT,48638.44,48333.44,6,-305.0,
 vision,SHORT,Dec 28 10:30 AM CT,Dec 28 10:35 AM CT,48237.1,48362.1,125,-125.0,140.75,-297.0,"stop, -1.0R before fees"
 your_rule,SHORT,Dec 28 10:30 AM CT,Dec 28 11:00 AM CT,48237.1,48597.53,6,-360.4,6.76,-28.38,opposite cross
 trend_filtered,SHORT,Dec 28 10:30 AM CT,Dec 28 11:00 AM CT,48237.1,48597.53,6,-360.4,6.76,-28.38,opposite cross
+your_rule,LONG,Dec 28 07:20 PM CT,Dec 28 08:05 PM CT,49047.33,48828.77,6,-218.6,6.76,-19.87,opposite cross
+your_rule,SHORT,Dec 28 08:05 PM CT,Dec 28 09:40 PM CT,48828.77,49029.04,6,-200.3,6.76,-18.77,opposite cross
+trend_filtered,SHORT,Dec 28 08:05 PM CT,Dec 28 09:40 PM CT,48828.77,49029.04,6,-200.3,6.76,-18.77,opposite cross
