@@ -234,3 +234,4 @@ your_rule,SHORT,Dec 31 07:30 AM CT,Dec 31 08:15 AM CT,50813.44,50957.59,6,-144.1
 trend_filtered,SHORT,Dec 31 07:30 AM CT,Dec 31 08:15 AM CT,50813.44,50957.59,6,-144.1,6.76,-15.4,opposite cross
 your_rule,LONG,Dec 31 08:15 AM CT,Dec 31 08:25 AM CT,50957.59,50691.33,6,-266.3,6.76,-22.73,opposite cross
 trend_filtered,SHORT,Dec 31 08:25 AM CT,Dec 31 08:30 AM CT,50691.33,50996.33,6,-305.0,6.76,-25.06,stop
+vision,SHORT,Dec 31 08:55 AM CT,Dec 31 03:00 PM CT,50613.01,49213.22,95,1399.8,106.97,1222.83,"end of NY day, +8.9R before fees"
