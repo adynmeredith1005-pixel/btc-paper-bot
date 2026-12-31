@@ -230,3 +230,7 @@ your_rule,LONG,Dec 30 06:45 PM CT,Dec 31 03:30 AM CT,50904.12,51086.8,6,182.7,6.
 your_rule,SHORT,Dec 31 03:30 AM CT,Dec 31 04:40 AM CT,50669.48,50974.48,6,-305.0,6.76,-25.06,stop
 trend_filtered,SHORT,Dec 31 03:30 AM CT,Dec 31 04:40 AM CT,50669.48,50974.48,6,-305.0,6.76,-25.06,stop
 your_rule,LONG,Dec 31 05:15 AM CT,Dec 31 07:30 AM CT,51031.12,50813.44,6,-217.7,6.76,-19.82,opposite cross
+your_rule,SHORT,Dec 31 07:30 AM CT,Dec 31 08:15 AM CT,50813.44,50957.59,6,-144.1,6.76,-15.4,opposite cross
+trend_filtered,SHORT,Dec 31 07:30 AM CT,Dec 31 08:15 AM CT,50813.44,50957.59,6,-144.1,6.76,-15.4,opposite cross
+your_rule,LONG,Dec 31 08:15 AM CT,Dec 31 08:25 AM CT,50957.59,50691.33,6,-266.3,6.76,-22.73,opposite cross
+trend_filtered,SHORT,Dec 31 08:25 AM CT,Dec 31 08:30 AM CT,50691.33,50996.33,6,-305.0,6.76,-25.06,stop
