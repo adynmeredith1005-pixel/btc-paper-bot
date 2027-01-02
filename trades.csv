@@ -244,3 +244,4 @@ trend_filtered,SHORT,Jan 01 08:45 AM CT,Jan 01 11:10 AM CT,48905.86,49210.86,6,-
 vision,SHORT,Jan 01 12:10 PM CT,Jan 01 03:00 PM CT,49115.91,48806.33,253,309.6,284.88,498.36,"end of NY day, +5.2R before fees"
 your_rule,SHORT,Jan 01 06:45 PM CT,Jan 01 06:50 PM CT,46628.51,46851.71,6,-223.2,6.76,-20.15,opposite cross
 trend_filtered,SHORT,Jan 01 12:10 PM CT,Jan 01 06:50 PM CT,49115.91,47683.81,6,1432.1,6.76,79.17,"half at target, rest opposite cross"
+your_rule,LONG,Jan 01 06:50 PM CT,Jan 01 11:35 PM CT,46851.71,46774.33,6,-77.4,6.76,-11.4,opposite cross
