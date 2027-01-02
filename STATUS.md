@@ -1,8 +1,8 @@
 # BTC paper bot: status
 
-Updated Jan 02 04:55 AM CT. Last closed 5-min candle Jan 02 04:50 AM CT, BTC 47,121. **Paper only: no real orders.**
+Updated Jan 02 05:35 AM CT. Last closed 5-min candle Jan 02 05:30 AM CT, BTC 47,150. **Paper only: no real orders.**
 
-**5-min:** EMA 9 47,087 is above VWAP 46,922.
+**5-min:** EMA 9 47,141 is above VWAP 46,926.
 
 **Daily trend rule (Donchian 20/10):** CASH. Trend rules long: 0 of 8 (none).
 
